@@ -175,7 +175,7 @@ These settings are intended to handle search engine crawlers, and especially pre
 #### Miscellaneous Settings
 |  Setting  |  Default  |  Explanation  |
 | :-------- | :-------- | :------------ |
-| `$emoticon_file` | "inc/emoticons.csv" | Emoticon definition file (see [[Emoticons]]). Comment out if you don't want to have emoticons to be used. |
+| `$emoticon_file` | "inc/emoticons.csv" | Emoticon definition file (see [Emoticons](CustomizationManual#emoticons)). Comment out if you don't want to have emoticons to be used. |
 
 <!-- ============================================== -->
 
