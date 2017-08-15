@@ -9,6 +9,7 @@ Like the [wiki:AdminManual], this again addresses the site admin. It shows how t
 
 * [Localization](#localization): Let _phpDiveLog_ speak your language
 * [Templates](#template-sets): Affect the general Look-and-Feel
+* [Emoticons](#emoticons): adjust available emoticon definitions
 
 
 <!-- ============================================== -->
@@ -44,3 +45,12 @@ All relevant files are to be found below the `templates/` directory, where each 
 To create you own template set, you could start with a copy of an existing template set. This ensures that you do not miss any place holders and/or block markers: If those are missing, your template will not work. Then simply edit the HTML in your copy with your favorite HTML editor, adjust the `*.css` file if necessary, replace some images in the `images/` subdirectory, and add the files to a new sub-directory below the `templates/*` directory.
 
 If it's just the colors and background images you don't like, you may want to modify the `*.css` files of the template set in question, or replace the images in its `images/` subdirectory.
+
+<!-- ============================================== -->
+
+## Emoticons
+To spice up your descriptions, phpDiveLog offers you the possibility to use emoticons (smileys and the like). For this, you need to set the emoticon definitions file in your configuration (see [configuration](AdminManual#configuration)).
+
+An example definition file is shipped (and configured with the default configuration). You are free to use your own replacement by pointing to a different file with the same structure, which is easy to create: it is a simple CSV file with two columns.
+
+For the emoticons in your descriptions to be recognized, make sure they are surrounded by white-spaces (i.e. spaces, tabs, line breaks). They need to "stand alone", to make sure no other text parts are mistaken as emoticons.
